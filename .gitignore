@@ -1,0 +1,13 @@
+# macOS
+.DS_Store
+
+# Swift / Xcode
+.build/
+DerivedData/
+*.xcworkspace/xcuserdata/
+xcuserdata/
+*.playground/timeline.xctimeline
+
+# Editors
+.vscode/
+.idea/
